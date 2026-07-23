@@ -1,0 +1,5 @@
+matplotlib>=3.5
+requests
+scapy
+paramiko
+psutil
